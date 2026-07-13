@@ -1,5 +1,7 @@
 # recsys-two-tower
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akshay-birla-03/recsys-two-tower/blob/main/notebooks/Run_in_Colab.ipynb)
+
 A compact, **tested** PyTorch **two-tower (dual-encoder) retrieval recommender** for
 e-commerce / streaming personalization. A **user tower** and an **item tower** each
 encode into a shared embedding space; training uses **in-batch negative sampling** with
